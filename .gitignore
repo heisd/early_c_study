@@ -1,0 +1,13 @@
+# 编译生成的可执行文件
+bin/
+file/bin/
+*.exe
+*.out
+*.o
+
+# VS Code 临时文件
+tempCodeRunnerFile.*
+
+# 系统文件
+.DS_Store
+Thumbs.db
